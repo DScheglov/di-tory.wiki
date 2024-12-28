@@ -1,6 +1,5 @@
 **di-tory** is a lightweight dependency injection library for TypeScript.
 
-
 ## Motivation
 
 The library is designed to enable writing clean and testable code without
