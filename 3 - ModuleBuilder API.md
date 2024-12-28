@@ -1,5 +1,3 @@
-# Module Builder API
-
 - [`Module()` Factory](#module-factory)
 - [`.private(resolvers, scope?)` Method](#privateresolvers-scope-method)
 - [`.public(resolvers, scope?)` Method](#publicresolvers-scope-method)

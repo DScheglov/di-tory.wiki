@@ -1,13 +1,3 @@
-# Concepts
-
-- [Module](#module)
-- [Module Builder](#module-builder)
-- [Visibility](#visibility)
-- [Resolver](#resolver)
-- [Lifecycle (Scope)](#lifecycle-scope)
-- [Implementation](#implementation)
-- [Initializers](#initializers)
-
 ## Module
 
 A container for instances of "Services," which are created on demand with

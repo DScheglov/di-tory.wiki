@@ -1,3 +1,1 @@
-# Life Cycles
-
 *... coming soon ...*
