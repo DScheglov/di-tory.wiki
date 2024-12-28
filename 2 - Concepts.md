@@ -1,4 +1,4 @@
-# Module
+## Module
 
 A container for instances of "Services," which are created on demand with
 resolving their dependencies.
@@ -40,7 +40,7 @@ main().catch(console.error);
 The module `app` contains instances of `Logger`, `UserRepository`, and
 `AuthService` services. The `signIn` function is a module method.
 
-# Module Builder
+## Module Builder
 
 An object that describes the module's structure by defining its resolvers
 and implementation. The module builder serves as the composition root for
@@ -71,7 +71,7 @@ The `ModuleBuilder` allows to create a module with the `create` method:
 const app = App.create({ logLevel: 'debug' });
 ```
 
-# Visibility
+## Visibility
 
 Defines whether an instance or method could be accessed from outside the module:
 
@@ -82,7 +82,7 @@ Defines whether an instance or method could be accessed from outside the module:
 In the [Getting Started Example](https://github.com/DScheglov/di-tory/tree/main/examples/getting-started) all service
 instances are private, and the `signIn` method is public.
 
-# Resolver
+## Resolver
 
 A function that accepts the module and returns a new instance.
 A resolver also accepts creation-time parameters, which must be provided when
@@ -165,7 +165,7 @@ assumed when the services were designed.
 
 So, don't worry about using `new` in resolvers. It's the right place to use it.
 
-# Lifecycle (Scope)
+## Lifecycle (Scope)
 
 A scope is where the instances are stored. The resolution scope can be:
 
@@ -186,7 +186,7 @@ In the [Getting Started Example](https://github.com/DScheglov/di-tory/tree/main/
 are "module" scoped, because it's the default scope and we didn't specify any
 other.
 
-# Implementation
+## Implementation
 
 A set of module methods that accept an object referencing the module's
 instances as the first parameter and additional parameters as the rest.
@@ -233,7 +233,7 @@ const app = App.create({ logLevel: 'debug' });
 app.run().catch(console.error);
 ```
 
-# Initializers
+## Initializers
 
 A set of functions that are called after the correspondent instance is created.
 The main purpose of initializers is to get able to resolve the circular dependencies.

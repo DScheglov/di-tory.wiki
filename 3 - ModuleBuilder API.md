@@ -1,4 +1,4 @@
-# `Module()` Factory
+## `Module()` Factory
 
 Creates a new module builder.
 
@@ -46,7 +46,7 @@ Main
 
 Despite the fact that all Main items are defined the type of the `Main` is lost.
 
-# `.private(resolvers, scope?)` Method
+## `.private(resolvers, scope?)` Method
 
 Defines one or more resolvers for private instances.
 
@@ -90,7 +90,7 @@ const Main = Module()
 The resolvers in each `.private` call can access the instances or methods defined in the
 previous `.private`, `.public`, `.privateImpl` and `.publicImpl` calls.
 
-# `.public(resolvers, scope?)` Method
+## `.public(resolvers, scope?)` Method
 
 Defines one or more resolvers for public instances.
 
@@ -130,7 +130,7 @@ const Main = Module()
 The resolvers in each `.public` call can access the instances or methods defined in the
 previous `.private`, `.public`, `.privateImpl` and `.publicImpl` calls.
 
-# `.privateImpl(implementation)` Method
+## `.privateImpl(implementation)` Method
 
 Defines one or more private methods.
 
@@ -181,7 +181,7 @@ the moment of the method call, not at the moment of method resolved as a Module 
 
 The Module methods could be used as a callbacks without any additional binding.
 
-# `.publicImpl(implementation)` Method
+## `.publicImpl(implementation)` Method
 
 Defines one or more public methods.
 
@@ -222,7 +222,7 @@ the moment of the method call, not at the moment of method resolved as a Module 
 
 The Module methods could be used as a callbacks without any additional binding.
 
-# `.init(initializers)` Method
+## `.init(initializers)` Method
 
 Defines one or more initializers.
 
@@ -254,7 +254,7 @@ interface ICreatable<Pb extends object, Params extends object> {
 }
 ```
 
-# `.create(params)` Method
+## `.create(params)` Method
 
 Creates a module with the provided parameters.
 

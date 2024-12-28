@@ -1,6 +1,6 @@
 **di-tory** is a lightweight dependency injection library for TypeScript.
 
-# Motivation
+## Motivation
 
 The library is designed to enable writing clean and testable code without
 cluttering the codebase with dependency injection boilerplate or relying
@@ -13,18 +13,18 @@ So the `di-tory` is:
 - **Framework Agnostic**: The library is designed to be used with any framework or without any framework.
 - **Platform Agnostic**: The library is designed to be used in Node.js, the browser, or any other platform.
 
-# Installation
+## Installation
 
 ```ts
 npm install di-tory
 ```
 
-# Examples
+## Examples
 
 - [Getting Started Example](https://github.com/DScheglov/di-tory/tree/main/examples/getting-started)
 - [Express Example](https://github.com/DScheglov/di-tory/tree/main/examples/express)
 
-# [Concepts](./2---Concepts)
+## [Concepts](./2---Concepts)
 
 The library is based on the following concepts:
 
@@ -36,7 +36,7 @@ The library is based on the following concepts:
 - [Implementation](./2---Concepts#implementation): A way to define a module methods.
 - [Initializers](./2---Concepts#initializers): A way to resolve circular dependencies, by initializing instances after their creation.
 
-# [Module Builder API](./3---ModuleBuilder-API)
+## [Module Builder API](./3---ModuleBuilder-API)
 
 The library core is a `ModuleBuilder` object, which is used to define a module structure.
 
@@ -55,6 +55,6 @@ The `ModuleBuilder` has the following methods:
 - [`.init(initializers)`](./3---ModuleBuilder-API#initinitializers-method): Defines initializers for instances.
 - [`.create(params)`](./3---ModuleBuilder-API#createparams-method): Creates an instance of the module.
 
-# [Lifecycle (Scope)](./4---Life-Cycles)
+## [Lifecycle (Scope)](./4---Life-Cycles)
 
 *... coming soon ...*
