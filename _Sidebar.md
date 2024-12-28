@@ -1,4 +1,4 @@
-* [Introduction](./Home)
+* [Home](./Home)
   * [Motivation](./Home#motivation)
   * [Installation](./Home#installation)
   * [Examples](./Home#examples)
