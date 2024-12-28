@@ -15,13 +15,13 @@
   * [Initializers](./Concepts#initializers)
 
 * [ModuleBuilder API](./ModuleBuilder-API)
-  * [`Module()` Factory](./ModuleBuilder-API#module-factory)
-  * [`.private(resolvers, scope?)` Method](./ModuleBuilder-API#privateresolvers-scope-method)
-  * [`.public(resolvers, scope?)` Method](./ModuleBuilder-API#publicresolvers-scope-method)
-  * [`.privateImpl(implementation)` Method](./ModuleBuilder-API#privateimplimplementation-method)
-  * [`.publicImpl(implementation)` Method](./ModuleBuilder-API#publicimplimplementation-method)
-  * [`.init(initializers)` Method](./ModuleBuilder-API#initinitializers-method)
-  * [`.create(params)` Method](./ModuleBuilder-API#createparams-method)
+  * [`Module()`](./ModuleBuilder-API#module-factory)
+  * [`.private(resolvers, scope?)`](./ModuleBuilder-API#privateresolvers-scope-method)
+  * [`.public(resolvers, scope?)`](./ModuleBuilder-API#publicresolvers-scope-method)
+  * [`.privateImpl(implementation)`](./ModuleBuilder-API#privateimplimplementation-method)
+  * [`.publicImpl(implementation)`](./ModuleBuilder-API#publicimplimplementation-method)
+  * [`.init(initializers)`](./ModuleBuilder-API#initinitializers-method)
+  * [`.create(params)`](./ModuleBuilder-API#createparams-method)
 
 
 * [Lifecycles](./Lifecycles)
